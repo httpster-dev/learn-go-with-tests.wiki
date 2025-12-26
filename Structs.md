@@ -1,4 +1,3 @@
-# Structs
 [A struct](https://golang.org/ref/spec#Struct_types) is just a named collection of fields where you can store data.
 
 Go’s structs are typed collections of fields. They’re useful for grouping data together to form records.
