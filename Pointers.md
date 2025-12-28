@@ -1,3 +1,6 @@
+[Pointers](https://gobyexample.com/pointers) let us _point_ to some values and then let us change them.
+So rather than taking a copy of the receiver, we instead take a pointer to that receiver so that we can change the original values within it.
+
 ```go
 // Package main will show how pointers work in contrast to values with 2 functions: zeroval and zeroptr.
 package main
